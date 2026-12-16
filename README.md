@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Jay888-DARK/DSA/tree/master/0049-group-anagrams) |
+| [0125-valid-palindrome](https://github.com/Jay888-DARK/DSA/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Jay888-DARK/DSA/tree/master/0242-valid-anagram) |
 | [1021-remove-outermost-parentheses](https://github.com/Jay888-DARK/DSA/tree/master/1021-remove-outermost-parentheses) |
 ## Stack
@@ -91,4 +92,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/Jay888-DARK/DSA/tree/master/0036-valid-sudoku) |
+## Two Pointers
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/Jay888-DARK/DSA/tree/master/0125-valid-palindrome) |
 <!---LeetCode Topics End-->
